@@ -1,0 +1,20 @@
+.aboutus {
+    background-color: #fff3e0;
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.aboutus h2 {
+    font-family: 'Brush Script MT', cursive;
+    color: #d2691e;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.aboutus p {
+    color: #5c3a21;
+    font-size: 1rem;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "name": "Budín de limón",
+    "price": 4500,
+    "category": "dulce",
+    "description": "Budín húmedo de limón con glaseado casero.",
+    "imageUrl": "/images/budin-limon.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Pan de masa madre",
+    "price": 3200,
+    "category": "salado",
+    "description": "Hogaza de 750 g con fermentación lenta de 24 horas.",
+    "imageUrl": "/images/pan-masa-madre.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Croissant de manteca",
+    "category": "dulce",
+    "price": 1200,
+    "description": "Hojaldre 100% manteca, crujiente por fuera y tierno por dentro.",
+    "imageUrl": "/images/croissant.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Tarta de manzana",
+    "price": 5200,
+    "category": "dulce",
+    "description": "Clásica tarta casera con base de masa sablée y relleno de manzanas caramelizadas.",
+    "imageUrl": "/images/tarta-manzana.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Focaccia con romero y oliva",
+    "price": 2800,
+    "category": "salado",
+    "description": "Focaccia esponjosa con romero fresco, aceite de oliva y sal marina.",
+    "imageUrl": "/images/focaccia.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Medialunas de grasa",
+    "price": 900,
+    "category": "dulce",
+    "description": "Tradicionales medialunas argentinas, doradas y con textura crujiente.",
+    "imageUrl": "/images/medialunas-grasa.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Empanadas de jamón y queso",
+    "price": 950,
+    "category": "salado",
+    "description": "Empanadas caseras con relleno cremoso de jamón natural y queso mozzarella.",
+    "imageUrl": "/images/empanadas-jyq.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Tostado de jamón y queso",
+    "price": 2500,
+    "category": "salado",
+    "description": "Clásico tostado argentino con pan de campo y queso fundido.",
+    "imageUrl": "/images/tostado.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Cheesecake de frutos rojos",
+    "price": 5800,
+    "category": "dulce",
+    "description": "Cheesecake cremoso con base de galletitas y coulis de frutos rojos naturales.",
+    "imageUrl": "/images/cheesecake.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Brownie con nuez",
+    "price": 4200,
+    "category": "dulce",
+    "description": "Brownie húmedo de chocolate belga con trozos de nuez mariposa.",
+    "imageUrl": "/images/brownie-nuez.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Sándwich veggie",
+    "price": 3700,
+    "category": "salado",
+    "description": "Pan integral con hummus, berenjenas grilladas, rúcula y tomate seco.",
+    "imageUrl": "/images/sandwich-veggie.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Café espresso",
+    "price": 1500,
+    "category": "bebida",
+    "description": "Café espresso intenso preparado con granos seleccionados 100% arábica.",
+    "imageUrl": "/images/cafe-espresso.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Café con leche",
+    "price": 1800,
+    "category": "bebida",
+    "description": "Mezcla perfecta de café espresso con leche vaporizada cremosa.",
+    "imageUrl": "/images/cafe-leche.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Té verde",
+    "price": 1400,
+    "category": "bebida",
+    "description": "Té verde orgánico en hebras, con aroma fresco y suave.",
+    "imageUrl": "/images/te-verde.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Jugo natural de naranja",
+    "price": 2200,
+    "category": "bebida",
+    "description": "Jugo recién exprimido, sin azúcar agregada ni conservantes.",
+    "imageUrl": "/images/jugo-naranja.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Alfajor de maicena",
+    "price": 900,
+    "category": "dulce",
+    "description": "Clásico alfajor relleno con dulce de leche y coco rallado.",
+    "imageUrl": "/images/alfajor-maicena.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Roll de canela",
+    "price": 2300,
+    "category": "dulce",
+    "description": "Rolls suaves con relleno de canela y glaseado de vainilla.",
+    "imageUrl": "/images/roll-canela.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Bagel con salmón",
+    "price": 5200,
+    "category": "salado",
+    "description": "Bagel casero con queso crema, salmón ahumado y alcaparras.",
+    "imageUrl": "/images/bagel-salmon.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Ensalada César",
+    "price": 4600,
+    "category": "salado",
+    "description": "Mix de verdes con pollo grillado, crutones, parmesano y aderezo casero.",
+    "imageUrl": "/images/ensalada-cesar.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Tarta de espinaca y ricotta",
+    "price": 3900,
+    "category": "salado",
+    "description": "Tarta artesanal con masa casera y relleno cremoso de espinaca y ricotta.",
+    "imageUrl": "/images/tarta-espinaca.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Budín marmolado",
+    "price": 4700,
+    "category": "dulce",
+    "description": "Budín con masa de vainilla y chocolate, suave y húmedo.",
+    "imageUrl": "/images/budin-marmolado.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Tostadas con palta",
+    "price": 3500,
+    "category": "salado",
+    "description": "Tostadas de pan integral con palta, limón, pimienta y sésamo.",
+    "imageUrl": "/images/tostadas-palta.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Lemon pie",
+    "price": 5600,
+    "category": "dulce",
+    "description": "Tarta de limón con crema ácida y merengue italiano.",
+    "imageUrl": "/images/lemon-pie.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Muffin de arándanos",
+    "price": 1900,
+    "category": "dulce",
+    "description": "Muffin esponjoso con arándanos frescos y azúcar impalpable.",
+    "imageUrl": "/images/muffin-arandanos.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Torta Rogel",
+    "price": 6500,
+    "category": "dulce",
+    "description": "Clásica torta argentina de capas finas con dulce de leche y merengue.",
+    "imageUrl": "/images/torta-rogel.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Pan de campo",
+    "price": 3000,
+    "category": "salado",
+    "description": "Pan rústico de miga suave y corteza crocante.",
+    "imageUrl": "/images/pan-campo.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Café frío con leche",
+    "price": 2000,
+    "category": "bebida",
+    "description": "Café espresso frío con leche y cubos de hielo.",
+    "imageUrl": "/images/cafe-frio-leche.jpg"
+  },
+  {
+    "id": 28,
+    "name": "Té chai latte",
+    "price": 2300,
+    "category": "bebida",
+    "description": "Té negro con especias y leche vaporizada, sabor suave y aromático.",
+    "imageUrl": "/images/te-chai.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Medialuna rellena de dulce de leche",
+    "price": 1300,
+    "category": "dulce",
+    "description": "Medialuna rellena con dulce de leche repostero, bañada con almíbar.",
+    "imageUrl": "/images/medialuna-dl.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Pizza individual de muzzarella",
+    "price": 4900,
+    "category": "salado",
+    "description": "Pizza casera individual con salsa de tomate y queso muzzarella fundido.",
+    "imageUrl": "/images/pizza-muzza.jpg"
+  }
+]

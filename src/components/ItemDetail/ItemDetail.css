@@ -1,0 +1,32 @@
+/* Contenedor centrado */
+.itemdetail-container {
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+}
+
+/* Ajustar tamaño del Item en detalle */
+.itemdetail-container .produc-item {
+    width: 350px; /* ancho fijo y bonito */
+    min-height: auto; /* deja que crezca según descripción */
+}
+
+/* Botón de agregar al carrito */
+.addcart-btn {
+    margin-top: 1rem;
+    padding: 0.6rem 1.2rem;
+    background-color: #d2691e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 100%;
+}
+
+.addcart-btn:hover {
+    background-color: #a0522d;
+    transform: translateY(-2px);
+}

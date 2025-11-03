@@ -2,7 +2,7 @@
   {
     "id": 1,
     "name": "Budín de limón",
-    "price": 4500,
+    "price": 4500, // como me va a salir tanto un budin pa?
     "category": "dulce",
     "description": "Budín húmedo de limón con glaseado casero.",
     "imageUrl": "/images/budin-limon.jpg"
